@@ -1,6 +1,6 @@
 # Architecture
 
-`tape-six-playwright` is the browser worker provider for [tape-six](https://github.com/uhop/tape-six): it runs each test file in its own browser context — a separate page and iframe with isolated cookies and storage — in a headless engine driven by Playwright (Chromium, Firefox, or WebKit, all through Playwright's uniform driver API), on Node, Deno, and Bun. Since tape-six 1.15.0 the shared driver machinery lives in core's browser-driver kit (`tape-six/driver/`): this package is the thin Playwright adapter — the driver-specific members, the bin identity, and the e2e suite that serves as the kit's real-browser gate. Runtime dependencies are minimal by design: `tape-six` (^1.15.0 — the kit floor) and `playwright` (browser automation).
+`tape-six-playwright` is the browser worker provider for [tape-six](https://github.com/uhop/tape-six): it runs each test file in its own browser context — a separate page and iframe with isolated cookies and storage — in a headless engine driven by Playwright (Chromium, Firefox, or WebKit, all through Playwright's uniform driver API), on Node, Deno, and Bun. Since tape-six 1.15.0 the shared driver machinery lives in core's browser-driver kit (`tape-six/driver/`): this package is the thin Playwright adapter — the driver-specific members, the bin identity, and the e2e suite that serves as the kit's real-browser gate. Runtime dependencies are minimal by design: `tape-six` (1.15.0 or later, for the kit; the range is in `package.json`) and `playwright` (browser automation).
 
 ## Project layout
 

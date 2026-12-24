@@ -80,7 +80,7 @@ tape-six-playwright/
 
 ## Dependencies
 
-- **`tape-six`** (^1.15.0 — the driver-kit floor) — the core test library. Imports: `driver/TestWorker.js` (the kit base class), `driver/cli.js` (`runDriverCli`), plus `utils/config.js` (`printFlagOptions`) in the wrapper bin.
+- **`tape-six`** (1.15.0 or later, for the driver kit; the range is in `package.json`) — the core test library. Imports: `driver/TestWorker.js` (the kit base class), `driver/cli.js` (`runDriverCli`), plus `utils/config.js` (`printFlagOptions`) in the wrapper bin.
 - **`playwright`** — headless browser automation (Chromium, Firefox, WebKit). Bundled Chromium is installed via `postinstall`; Firefox and WebKit are fetched on demand (`npm run browser:all`).
 
 ## Server

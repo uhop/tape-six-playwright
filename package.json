@@ -65,7 +65,7 @@
     "llms-full.txt"
   ],
   "dependencies": {
-    "playwright": "^1.66.0",
+    "playwright": "^1.66.1",
     "tape-six": "^1.18.1"
   },
   "tape6": {
@@ -84,7 +84,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "prettier": "^3.10.2",
-    "typescript": "^7.0.2"
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2"
   }
 }
