@@ -30,11 +30,9 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: ${{matrix.node-version}}
-      - run: |
-          npm ci
-          # chromium is installed by postinstall; add firefox. webkit is
-          # intentionally omitted — its system deps are brittle on newer
-          # distros; verify it via the Playwright Docker image instead.
-          npx playwright install --with-deps firefox
-          npm test
-          npm run test:firefox
+      # One step per command: on Windows, a block reports only its last command's exit code.
+      - run: npm ci
+      # WebKit is left out: its system libraries are brittle on newer distros. Run test:webkit locally.
+      - run: npx playwright install --with-deps firefox
+      - run: npm test
+      - run: npm run test:firefox
