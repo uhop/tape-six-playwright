@@ -22,7 +22,8 @@ giving tests access to real DOM, browser APIs, and the full web platform. Tests 
 npm i -D tape-six-playwright
 ```
 
-Playwright's bundled Chromium is installed automatically via `postinstall`. Firefox and
+A `postinstall` script downloads Playwright's Chromium. npm 12 skips install scripts until you
+approve them. There, run `npx playwright install chromium` once. Firefox and
 WebKit are optional — add them with `npm run browser:all` (or `npx playwright install
 firefox webkit`) when you want to run on those engines.
 

@@ -8,7 +8,7 @@
 npm i -D tape-six-playwright
 ```
 
-Chromium is installed automatically via `postinstall`. Add Firefox/WebKit on demand with `npm run browser:all` (or `npx playwright install firefox webkit`).
+A `postinstall` script downloads Chromium. npm 12 skips install scripts that the project hasn't approved: run `npx playwright install chromium` once. Add Firefox/WebKit on demand with `npm run browser:all` (or `npx playwright install firefox webkit`).
 
 ## Quick start
 

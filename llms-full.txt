@@ -17,7 +17,7 @@
 npm i -D tape-six-playwright
 ```
 
-Playwright's bundled Chromium is installed automatically via `postinstall`. Firefox and WebKit are optional — add them with `npm run browser:all` (or `npx playwright install firefox webkit`; on Linux add `npx playwright install-deps`).
+A `postinstall` script downloads Playwright's Chromium. npm 12 skips install scripts that the project hasn't approved: run `npx playwright install chromium` once, or approve the script with `npm install-scripts approve tape-six-playwright --no-allow-scripts-pin` before a clean install. Firefox and WebKit are optional — add them with `npm run browser:all` (or `npx playwright install firefox webkit`; on Linux add `npx playwright install-deps`).
 
 ## Quick start
 
